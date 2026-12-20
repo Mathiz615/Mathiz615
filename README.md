@@ -21,12 +21,12 @@ Busco prácticas o trabajos freelance de desarrollo de software, desarrollo web 
 
 **Web (HTML, CSS y JavaScript)**
 
-| Proyecto | Qué es |
-|---|---|
-| [MercadoVeci](https://github.com/Mathiz615/mercadoveci) | Prototipo de tienda en línea para puestos de mercado y bodegas del barrio |
-| [SaludYa](https://github.com/Mathiz615/saludya) | Prototipo de app web para buscar médicos y reservar citas |
-| [Explora Perú](https://github.com/Mathiz615/explora-peru) | Prototipo de página para descubrir destinos de viaje en Perú |
-| [Web para cebichería](https://github.com/Mathiz615/web-cebicheria) | Carta, pedidos por delivery y reservas de mesa |
+| Proyecto | Qué es | Demo |
+|---|---|---|
+| [MercadoVeci](https://github.com/Mathiz615/mercadoveci) | Prototipo de tienda en línea para puestos de mercado y bodegas del barrio | [Ver](https://mathiz615.github.io/mercadoveci/) |
+| [SaludYa](https://github.com/Mathiz615/saludya) | Prototipo de app web para buscar médicos y reservar citas | [Ver](https://mathiz615.github.io/saludya/) |
+| [Explora Perú](https://github.com/Mathiz615/explora-peru) | Prototipo de página para descubrir destinos de viaje en Perú | [Ver](https://mathiz615.github.io/explora-peru/) |
+| [Web para cebichería](https://github.com/Mathiz615/web-cebicheria) | Carta, pedidos por delivery y reservas de mesa | [Ver](https://mathiz615.github.io/web-cebicheria/) |
 
 ## Herramientas
 
